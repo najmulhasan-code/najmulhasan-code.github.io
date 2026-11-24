@@ -6,7 +6,8 @@ interface Role {
   location: string;
   startDate: string;
   endDate?: string;
-  advisor?: string;
+  supervisor?: { label: 'Advisor' | 'Mentor' | 'Mentors'; name: string };
+  researchAreas?: string[];
 }
 
 interface Organization {
@@ -50,6 +51,8 @@ const roles: Role[] = [
     location: 'Remote',
     startDate: '2026-02-01',
     endDate: '2026-04-30',
+    supervisor: { label: 'Mentor', name: 'Joel Christoph' },
+    researchAreas: ['AI Compute Governance', 'Game-Theoretic Analysis'],
   },
   {
     position: 'Undergraduate Research Assistant',
@@ -57,7 +60,13 @@ const roles: Role[] = [
     location: 'Pembroke, NC',
     startDate: '2024-05-01',
     endDate: '2026-05-01',
-    advisor: 'Dr. Prashanth BusiReddyGari',
+    supervisor: { label: 'Advisor', name: 'Dr. Prashanth BusiReddyGari' },
+    researchAreas: [
+      'Multi-Agent LLM Systems',
+      'LLM Evaluation',
+      'Reinforcement Learning for LLMs',
+      'Lightweight Cryptography',
+    ],
   },
   {
     position: 'SOC Analyst',
@@ -72,7 +81,8 @@ const roles: Role[] = [
     location: 'Pembroke, NC',
     startDate: '2023-09-01',
     endDate: '2025-12-01',
-    advisor: 'Dr. Shaohu Zhang',
+    supervisor: { label: 'Advisor', name: 'Dr. Shaohu Zhang' },
+    researchAreas: ['Cross-Lingual Speech Emotion Recognition', 'LLM-Based Phishing Detection'],
   },
   {
     position: 'Research Assistant',
@@ -80,7 +90,8 @@ const roles: Role[] = [
     location: 'Pembroke, NC',
     startDate: '2025-05-01',
     endDate: '2025-06-30',
-    advisor: 'Dr. Prashanth BusiReddyGari and Dr. Shaohu Zhang',
+    supervisor: { label: 'Mentors', name: 'Dr. Prashanth BusiReddyGari and Dr. Shaohu Zhang' },
+    researchAreas: ['LLM-Based Phishing Detection', 'Adversarial Robustness of LLMs'],
   },
   {
     position: 'Research Assistant',
@@ -88,7 +99,8 @@ const roles: Role[] = [
     location: 'Pembroke, NC',
     startDate: '2024-01-01',
     endDate: '2024-04-01',
-    advisor: 'Dr. Shaohu Zhang',
+    supervisor: { label: 'Mentor', name: 'Dr. Shaohu Zhang' },
+    researchAreas: ['Cross-Lingual Speech Emotion Recognition'],
   },
   {
     position: 'Programming Intern',
@@ -221,9 +233,15 @@ export default function Experience() {
                         {formatRange(role)}
                       </p>
                     </div>
-                    {role.advisor && (
+                    {role.supervisor && (
                       <p className="mt-2 text-sm leading-relaxed text-gray-500">
-                        Advised by {role.advisor}
+                        {role.supervisor.label}: {role.supervisor.name}
+                      </p>
+                    )}
+                    {role.researchAreas && (
+                      <p className={`text-sm leading-relaxed text-gray-500 ${role.supervisor ? 'mt-0.5' : 'mt-2'}`}>
+                        {role.researchAreas.length === 1 ? 'Research Area' : 'Research Areas'}:{' '}
+                        {role.researchAreas.join(', ')}
                       </p>
                     )}
                   </div>

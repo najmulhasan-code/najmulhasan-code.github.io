@@ -15,6 +15,16 @@
     <summary type="text">RL with LoRA on Qwen3.5-4B using rule-based checks, sandboxed rendering, frame checks and a VLM judge. More answers passed the rule-based checks and showed motion; isometric drawing remained rare.</summary>
   </entry>
   <entry>
+    <id>https://najmulhasan-code.github.io/research/dpmarl</id>
+    <title>Reward and Behavioral Measures of LLM Coordination in Dining Philosophers</title>
+    <link href="https://najmulhasan-code.github.io/research/dpmarl"/>
+    <published>2026-10-18T00:00:00Z</published>
+    <updated>2026-10-18T00:00:00Z</updated>
+    <author><name>Najmul Hasan</name></author>
+    <author><name>Prashanth BusiReddyGari</name></author>
+    <summary type="text">Does high reward indicate productive coordination among language-model agents sharing resources? We examine this question in dining philosophers, where instances of the same model must acquire shared forks to eat. We evaluate seven model conditions across 630 episodes at five, ten, and fifteen philosophers, measuring scalar reward, deadlock, and meal throughput. At five philosophers, Mistral-Small 24B receives mean reward 0.827 while producing no meals. The reward decomposition explains this mismatch: avoiding deadlock earns a bonus without requiring meal production. To assess a policy trained with this reward, we compare the final checkpoint from a single Qwen3-14B group relative policy optimization (GRPO) training run with its base model. At five philosophers, the trained model has lower throughput (0.008 versus 0.020) and a higher deadlock rate in point estimates. Differences in mean episode reward are not statistically significant at any evaluated philosopher count. These findings show that the evaluated reward can assign high scores without task progress and support reporting behavioral measures alongside reward when comparing models and evaluating fine-tuned policies.</summary>
+  </entry>
+  <entry>
     <id>https://najmulhasan-code.github.io/blog/refusal-to-redirection</id>
     <title>From Refusal to Redirection After Safety Fine-Tuning</title>
     <link href="https://najmulhasan-code.github.io/blog/refusal-to-redirection"/>

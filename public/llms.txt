@@ -6,7 +6,18 @@ This file indexes the public research and project materials on this site. Use ea
 
 ## Research papers
 
-### 1. [DPBench: Structural Determinants of Multi-Agent LLM Coordination Under Simultaneous Resource Contention](https://najmulhasan-code.github.io/research/dpbench)
+### 1. [Reward and Behavioral Measures of LLM Coordination in Dining Philosophers](https://najmulhasan-code.github.io/research/dpmarl)
+
+- Authors: Najmul Hasan, Prashanth BusiReddyGari
+- Published: 2026-10-18
+- Venue: arXiv preprint arXiv:2606.07845, Oct. 2026
+- Keywords: multi-agent systems, large language models, reinforcement learning, GRPO, reward design, coordination, deadlock, Dining Philosophers
+- Abstract: Does high reward indicate productive coordination among language-model agents sharing resources? We examine this question in dining philosophers, where instances of the same model must acquire shared forks to eat. We evaluate seven model conditions across 630 episodes at five, ten, and fifteen philosophers, measuring scalar reward, deadlock, and meal throughput. At five philosophers, Mistral-Small 24B receives mean reward 0.827 while producing no meals. The reward decomposition explains this mismatch: avoiding deadlock earns a bonus without requiring meal production. To assess a policy trained with this reward, we compare the final checkpoint from a single Qwen3-14B group relative policy optimization (GRPO) training run with its base model. At five philosophers, the trained model has lower throughput (0.008 versus 0.020) and a higher deadlock rate in point estimates. Differences in mean episode reward are not statistically significant at any evaluated philosopher count. These findings show that the evaluated reward can assign high scores without task progress and support reporting behavioral measures alongside reward when comparing models and evaluating fine-tuned policies.
+- Records and resources: [arXiv](https://arxiv.org/abs/2606.07845v2) | [Code](https://github.com/najmulhasan-code/dpmarl)
+- Citation files: [BibTeX](https://najmulhasan-code.github.io/papers/dpmarl/citation.bib) | [RIS](https://najmulhasan-code.github.io/papers/dpmarl/citation.ris)
+- Portfolio article and metadata: [JSON](https://najmulhasan-code.github.io/discovery/papers/dpmarl.json)
+
+### 2. [DPBench: Structural Determinants of Multi-Agent LLM Coordination Under Simultaneous Resource Contention](https://najmulhasan-code.github.io/research/dpbench)
 
 - Authors: Najmul Hasan, Prashanth BusiReddyGari
 - Published: 2026-06-03
@@ -17,7 +28,7 @@ This file indexes the public research and project materials on this site. Use ea
 - Citation files: [BibTeX](https://najmulhasan-code.github.io/papers/dpbench/citation.bib) | [RIS](https://najmulhasan-code.github.io/papers/dpbench/citation.ris)
 - Portfolio article and metadata: [JSON](https://najmulhasan-code.github.io/discovery/papers/dpbench.json)
 
-### 2. [LLM-PEA: Leveraging Large Language Models Against Phishing Email Attacks](https://najmulhasan-code.github.io/research/phishing-email-detection)
+### 3. [LLM-PEA: Leveraging Large Language Models Against Phishing Email Attacks](https://najmulhasan-code.github.io/research/phishing-email-detection)
 
 - Authors: Najmul Hasan, Prashanth BusiReddyGari, Haitao Zhao, Yihao Ren, Jinsheng Xu, Shaohu Zhang
 - Published: 2026-06-22
@@ -28,7 +39,7 @@ This file indexes the public research and project materials on this site. Use ea
 - Citation files: [BibTeX](https://najmulhasan-code.github.io/papers/phishing-email-detection/citation.bib) | [RIS](https://najmulhasan-code.github.io/papers/phishing-email-detection/citation.ris)
 - Portfolio article and metadata: [JSON](https://najmulhasan-code.github.io/discovery/papers/phishing-email-detection.json)
 
-### 3. [Benchmarking Large Language Models for Zero-shot and Few-shot Phishing URL Detection](https://najmulhasan-code.github.io/research/phishing-url-detection)
+### 4. [Benchmarking Large Language Models for Zero-shot and Few-shot Phishing URL Detection](https://najmulhasan-code.github.io/research/phishing-url-detection)
 
 - Authors: Najmul Hasan, Prashanth BusiReddyGari
 - Published: 2025-12-01
@@ -39,7 +50,7 @@ This file indexes the public research and project materials on this site. Use ea
 - Citation files: [BibTeX](https://najmulhasan-code.github.io/papers/phishing-url-detection/citation.bib) | [RIS](https://najmulhasan-code.github.io/papers/phishing-url-detection/citation.ris)
 - Portfolio article and metadata: [JSON](https://najmulhasan-code.github.io/discovery/papers/phishing-url-detection.json)
 
-### 4. [CRC-Screen: Certified DNA-Synthesis Hazard Screening Under Taxonomic Shift](https://najmulhasan-code.github.io/research/crc-screen)
+### 5. [CRC-Screen: Certified DNA-Synthesis Hazard Screening Under Taxonomic Shift](https://najmulhasan-code.github.io/research/crc-screen)
 
 - Authors: Najmul Hasan
 - Published: 2026-06-14
@@ -50,7 +61,7 @@ This file indexes the public research and project materials on this site. Use ea
 - Citation files: [BibTeX](https://najmulhasan-code.github.io/papers/crc-screen/citation.bib) | [RIS](https://najmulhasan-code.github.io/papers/crc-screen/citation.ris)
 - Portfolio article and metadata: [JSON](https://najmulhasan-code.github.io/discovery/papers/crc-screen.json)
 
-### 5. [Honeypot Protocol](https://najmulhasan-code.github.io/research/honeypot-protocol)
+### 6. [Honeypot Protocol](https://najmulhasan-code.github.io/research/honeypot-protocol)
 
 - Authors: Najmul Hasan
 - Published: 2026-03-01
@@ -61,7 +72,7 @@ This file indexes the public research and project materials on this site. Use ea
 - Citation files: [BibTeX](https://najmulhasan-code.github.io/papers/honeypot-protocol/citation.bib) | [RIS](https://najmulhasan-code.github.io/papers/honeypot-protocol/citation.ris)
 - Portfolio article and metadata: [JSON](https://najmulhasan-code.github.io/discovery/papers/honeypot-protocol.json)
 
-### 6. [Time-Complexity Characterization of the NIST Lightweight Cryptography Finalists](https://najmulhasan-code.github.io/research/nist-crypto)
+### 7. [Time-Complexity Characterization of the NIST Lightweight Cryptography Finalists](https://najmulhasan-code.github.io/research/nist-crypto)
 
 - Authors: Najmul Hasan, Prashanth BusiReddyGari
 - Published: 2026-01-05
