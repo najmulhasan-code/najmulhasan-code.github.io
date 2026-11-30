@@ -34,6 +34,9 @@ yarn-error.log*
 # env files 
 .env*
 
+# generated at build time
+/src/data/contributions.generated.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

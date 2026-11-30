@@ -1,8 +1,11 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { ScholarIcon, GithubIcon, LinkedinIcon, XIcon } from './icons';
+import Contributions from './Contributions';
+import { getContributionCalendar } from '@/data/contributions';
 
 export default function Hero() {
+  const calendar = getContributionCalendar();
   const socialLinks = [
     { label: 'Google Scholar', url: 'https://scholar.google.com/citations?user=YL8xF4MAAAAJ&hl=en&oi=ao', Icon: ScholarIcon },
     { label: 'GitHub', url: 'https://github.com/najmulhasan-code', Icon: GithubIcon },
@@ -54,21 +57,23 @@ export default function Hero() {
 
             <div className="space-y-4 text-base text-gray-700 leading-[1.7]">
               <p>
-                My research interests are in how choices in data, architecture, and optimization, during both pretraining and post-training, shape what language models learn and how they behave.
+                I like understanding how language models work and building software with them.
               </p>
 
               <p>
-                In post-training, I have <Link href="/blog/isometric-scenes">trained a model with reinforcement learning</Link> to write animated SVG scenes, and <Link href="/blog/refusal-to-redirection">studied how safety fine-tuning changes</Link> a model&apos;s behavior.
+                In research, I am interested in how choices in data, architecture, and optimization, during both pretraining and post-training, shape what language models learn and how they behave. I have <Link href="/blog/isometric-scenes">trained a model with reinforcement learning</Link> to write animated SVG scenes, <Link href="/blog/refusal-to-redirection">studied how safety fine-tuning changes</Link> a model&apos;s behavior, built <Link href="/research/dpbench">DPBench</Link>, a benchmark for coordination in multi-agent LLM systems, and <Link href="/research/dpmarl">compared a GRPO-trained policy</Link> with its base model on the same dining philosophers task.
               </p>
 
               <p>
-                I am currently a Quality Engineering Intern, AI/ML, at <a href="https://www.rocketlawyer.com/" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Rocket Lawyer</a>.
+                In software engineering, I build agents and developer tools. I am building <a href="https://github.com/najmulhasan-code/iCode" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">iCode</a>, an open-source coding agent for Visual Studio Code. I have also built <Link href="/blog/sage">SAGE</Link>, a multi-agent research framework, and <a href="https://github.com/najmulhasan-code/sift" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">SIFT</a>, an agent that triages IT support tickets. I am currently a Quality Engineering Intern, AI/ML, at <a href="https://www.rocketlawyer.com/" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Rocket Lawyer</a>, where I build AI agents and LLM tooling on the Copilot team.
               </p>
 
               <p>
-                I hold a B.S. in Computer Science, with minors in Mathematics and Physics, from the University of North Carolina at Pembroke, where I worked with <a href="https://www.uncp.edu/about/directory/prashanth-busi_reddy_gari.html" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Dr. Prashanth BusiReddyGari</a> and <a href="https://zhangshaohu.github.io/" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Dr. Shaohu Zhang</a>. I was an AI Safety Research Fellow at <a href="https://algoverseairesearch.org" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Algoverse</a>. I completed the AI Safety Fundamentals Fellowship (AISF) with <a href="https://aialignment.mit.edu/" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">MIT AI Alignment (MAIA)</a> and <a href="https://bluedot.org/courses/technical-ai-safety" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">BlueDot Impact&apos;s Technical AI Safety course</a>.
+                I hold a B.S. in Computer Science, with minors in Mathematics and Physics, from the University of North Carolina at Pembroke, where I worked with <a href="https://www.uncp.edu/about/directory/prashanth-busi_reddy_gari.html" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Dr. Prashanth BusiReddyGari</a> and <a href="https://zhangshaohu.github.io/" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Dr. Shaohu Zhang</a>. I was an AI Safety Research Fellow at <a href="https://algoverseairesearch.org" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Algoverse</a>. I completed the AI Safety Fundamentals Fellowship (AISF) with <a href="https://aialignment.mit.edu/" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">MIT AI Alignment (MAIA)</a>, and BlueDot Impact&apos;s <a href="https://bluedot.org/certification?id=recsgqRnrK7oiwEzT" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Technical AI Safety</a> and <a href="https://bluedot.org/certification?id=recASA7AqvrxlOkPL" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Frontier AI Governance</a> courses.
               </p>
             </div>
+
+            {calendar && <Contributions calendar={calendar} />}
           </div>
         </div>
       </div>

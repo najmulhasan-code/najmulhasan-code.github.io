@@ -8,7 +8,7 @@ import "./globals.css";
 const SITE_DESCRIPTION = profile.description;
 
 const SITE_SHORT_DESCRIPTION =
-  "Researcher interested in the pretraining and post-training of language models.";
+  "Language model researcher and software engineer.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://najmulhasan-code.github.io"),
@@ -105,7 +105,7 @@ const websiteJsonLd = {
   url: "https://najmulhasan-code.github.io",
   name: "Najmul Hasan",
   description:
-    "Academic portfolio of Najmul Hasan, a researcher interested in the pretraining and post-training of language models.",
+    "Portfolio of Najmul Hasan, a language model researcher and software engineer.",
   inLanguage: "en-US",
   author: { "@id": "https://najmulhasan-code.github.io/#person" },
 };

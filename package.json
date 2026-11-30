@@ -5,9 +5,10 @@
   "scripts": {
     "generate:research": "node scripts/generate-research-assets.mjs",
     "check:research": "node scripts/check-research-assets.mjs",
-    "predev": "npm run generate:research",
+    "generate:contributions": "node scripts/fetch-contributions.mjs",
+    "predev": "npm run generate:research && npm run generate:contributions",
     "dev": "next dev",
-    "prebuild": "npm run generate:research && npm run check:research",
+    "prebuild": "npm run generate:research && npm run check:research && npm run generate:contributions",
     "build": "next build",
     "postbuild": "node scripts/check-static-export.mjs",
     "start": "next start",
