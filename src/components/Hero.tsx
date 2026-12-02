@@ -57,15 +57,15 @@ export default function Hero() {
 
             <div className="space-y-4 text-base text-gray-700 leading-[1.7]">
               <p>
-                I like understanding how language models work and building software with them.
+                I do research on language models, and I build software.
               </p>
 
               <p>
-                In research, I am interested in how choices in data, architecture, and optimization, during both pretraining and post-training, shape what language models learn and how they behave. I have <Link href="/blog/isometric-scenes">trained a model with reinforcement learning</Link> to write animated SVG scenes, <Link href="/blog/refusal-to-redirection">studied how safety fine-tuning changes</Link> a model&apos;s behavior, built <Link href="/research/dpbench">DPBench</Link>, a benchmark for coordination in multi-agent LLM systems, and <Link href="/research/dpmarl">compared a GRPO-trained policy</Link> with its base model on the same dining philosophers task.
+                In research, I am interested in how choices in data, architecture, and optimization, during both pretraining and post-training, shape what language models learn and how they behave. I have <Link href="/blog/isometric-scenes">trained a model with reinforcement learning</Link> to write animated SVG scenes, <Link href="/blog/refusal-to-redirection">studied how safety fine-tuning changes</Link> a model&apos;s behavior, built <Link href="/research/dpbench">DPBench</Link>, a benchmark for coordination in multi-agent LLM systems, and <Link href="/research/dpmarl">fine-tuned a model with GRPO</Link> for multi-agent coordination, showing that a high reward can come without task progress.
               </p>
 
               <p>
-                In software engineering, I build agents and developer tools. I am building <a href="https://github.com/najmulhasan-code/iCode" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">iCode</a>, an open-source coding agent for Visual Studio Code. I have also built <Link href="/blog/sage">SAGE</Link>, a multi-agent research framework, and <a href="https://github.com/najmulhasan-code/sift" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">SIFT</a>, an agent that triages IT support tickets. I am currently a Quality Engineering Intern, AI/ML, at <a href="https://www.rocketlawyer.com/" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Rocket Lawyer</a>, where I build AI agents and LLM tooling on the Copilot team.
+                In software engineering, I build agents and developer tools. I am building <a href="https://github.com/najmulhasan-code/iCode" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">iCode</a>, an open-source coding agent for Visual Studio Code. I have also built <Link href="/blog/sage">SAGE</Link>, a framework where multiple agents research a question, debate it, and synthesize an answer, and <a href="https://github.com/najmulhasan-code/sift" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">SIFT</a>, an agent that triages IT support tickets. I am currently a Quality Engineering Intern, AI/ML, at <a href="https://www.rocketlawyer.com/" target="_blank" rel="noopener noreferrer" className="text-teal-700 hover:underline">Rocket Lawyer</a>, where I build AI agents and LLM tooling on the Copilot team.
               </p>
 
               <p>
