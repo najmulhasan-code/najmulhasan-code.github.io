@@ -23,8 +23,8 @@ export default function Hero() {
               <Image
                 src="/images/najmul-hasan-profile.webp"
                 alt="Najmul Hasan"
-                width={720}
-                height={960}
+                width={800}
+                height={800}
                 className="rounded-xl w-48 h-auto sm:w-52 lg:w-60 object-cover object-top shadow-[0_18px_45px_rgba(23,43,49,0.12)] ring-1 ring-gray-200"
                 preload
               />
