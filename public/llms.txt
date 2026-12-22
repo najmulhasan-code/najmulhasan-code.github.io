@@ -85,6 +85,13 @@ This file indexes the public research and project materials on this site. Use ea
 
 ## Writing
 
+### [INTELLECT-3 vs INTELLECT-4](https://najmulhasan-code.github.io/blog/intellect-3-vs-4)
+
+- Published: 2026-12-22
+- Summary: INTELLECT-3 and INTELLECT-4 have the same basic block: attention, then MoE. The main differences are the residual path and attention.
+- Topics: LLM Architecture, INTELLECT-3, INTELLECT-4, Sparse Attention, Hyper-Connections, Mixture of Experts
+- Full blog article and metadata: [JSON](https://najmulhasan-code.github.io/discovery/blog/intellect-3-vs-4.json)
+
 ### [RL Post-Training Qwen3.5-4B to Write Animated Isometric SVG Scenes](https://najmulhasan-code.github.io/blog/isometric-scenes)
 
 - Published: 2026-11-07

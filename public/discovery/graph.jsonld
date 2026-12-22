@@ -347,6 +347,30 @@
     },
     {
       "@type": "BlogPosting",
+      "@id": "https://najmulhasan-code.github.io/blog/intellect-3-vs-4#article",
+      "url": "https://najmulhasan-code.github.io/blog/intellect-3-vs-4",
+      "headline": "INTELLECT-3 vs INTELLECT-4",
+      "description": "INTELLECT-3 and INTELLECT-4 have the same basic block: attention, then MoE. The main differences are the residual path and attention.",
+      "author": {
+        "@id": "https://najmulhasan-code.github.io/#person"
+      },
+      "datePublished": "2026-12-22",
+      "inLanguage": "en",
+      "keywords": [
+        "LLM Architecture",
+        "INTELLECT-3",
+        "INTELLECT-4",
+        "Sparse Attention",
+        "Hyper-Connections",
+        "Mixture of Experts"
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://najmulhasan-code.github.io/blog/intellect-3-vs-4"
+      }
+    },
+    {
+      "@type": "BlogPosting",
       "@id": "https://najmulhasan-code.github.io/blog/isometric-scenes#article",
       "url": "https://najmulhasan-code.github.io/blog/isometric-scenes",
       "headline": "RL Post-Training Qwen3.5-4B to Write Animated Isometric SVG Scenes",

@@ -1,0 +1,75 @@
+/* Styles for the intellect-3-vs-4 post only: a wide figure, then a short note whose key words carry the figure colours. */
+
+[data-post="intellect-3-vs-4"].watercolor-article {
+  background: #ffffff;
+}
+
+[data-post="intellect-3-vs-4"] .post-hero {
+  padding-top: 2.5rem;
+  padding-bottom: 1.5rem;
+}
+
+/* Lines the title up with the text column. */
+[data-post="intellect-3-vs-4"] .post-hero-inner {
+  max-width: 44.25rem;
+}
+
+[data-post="intellect-3-vs-4"] .post-hero h1 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* The figure runs wider than the page column. */
+[data-post="intellect-3-vs-4"] .post-teaser {
+  position: relative;
+  left: 50%;
+  width: min(calc(100vw - 2rem), 84rem) !important;
+  margin-left: 0;
+  margin-right: 0;
+  transform: translateX(-50%);
+}
+
+[data-post="intellect-3-vs-4"] .post-teaser > div {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+[data-post="intellect-3-vs-4"] .post-prose {
+  color: #1f2a2e;
+}
+
+[data-post="intellect-3-vs-4"] .post-prose p {
+  margin: 0 0 1.35rem;
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+[data-post="intellect-3-vs-4"] .post-prose mark {
+  padding: 0 0.1em;
+  background: none;
+  color: inherit;
+  font-weight: 600;
+  box-shadow: inset 0 -0.45em 0 var(--part);
+}
+
+[data-post="intellect-3-vs-4"] mark.residual { --part: #c4ddfa; }
+[data-post="intellect-3-vs-4"] mark.attention { --part: #ffd9ae; }
+[data-post="intellect-3-vs-4"] mark.experts { --part: #cfe9bf; }
+
+/* Phones: the labels stay readable and the figure scrolls sideways. */
+@media (max-width: 767px) {
+  [data-post="intellect-3-vs-4"] .post-teaser {
+    left: 0;
+    width: 100% !important;
+    transform: none;
+  }
+
+  [data-post="intellect-3-vs-4"] .post-teaser > div {
+    overflow-x: auto;
+  }
+
+  [data-post="intellect-3-vs-4"] .post-teaser img {
+    width: 60rem;
+    max-width: none;
+  }
+}

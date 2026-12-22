@@ -307,6 +307,25 @@
   ],
   "posts": [
     {
+      "slug": "intellect-3-vs-4",
+      "title": "INTELLECT-3 vs INTELLECT-4",
+      "author": "Najmul Hasan",
+      "date": "2026-12-22",
+      "description": "INTELLECT-3 and INTELLECT-4 have the same basic block: attention, then MoE. The main differences are the residual path and attention.",
+      "category": "LLM Architecture",
+      "tags": [
+        "LLM Architecture",
+        "INTELLECT-3",
+        "INTELLECT-4",
+        "Sparse Attention",
+        "Hyper-Connections",
+        "Mixture of Experts"
+      ],
+      "canonicalUrl": "https://najmulhasan-code.github.io/blog/intellect-3-vs-4",
+      "documentUrl": "https://najmulhasan-code.github.io/discovery/blog/intellect-3-vs-4.json",
+      "links": []
+    },
+    {
       "slug": "isometric-scenes",
       "title": "RL Post-Training Qwen3.5-4B to Write Animated Isometric SVG Scenes",
       "author": "Najmul Hasan",

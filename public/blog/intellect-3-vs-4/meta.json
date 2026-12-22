@@ -1,0 +1,21 @@
+{
+  "title": "INTELLECT-3 vs INTELLECT-4",
+  "date": "2026-12-22",
+  "description": "INTELLECT-3 and INTELLECT-4 have the same basic block: attention, then MoE. The main differences are the residual path and attention.",
+  "excerpt": "INTELLECT-3 and INTELLECT-4 have the same basic block: attention, then MoE. The main differences are the residual path and attention.",
+  "category": "LLM Architecture",
+  "tags": [
+    "LLM Architecture",
+    "INTELLECT-3",
+    "INTELLECT-4",
+    "Sparse Attention",
+    "Hyper-Connections",
+    "Mixture of Experts"
+  ],
+  "thumbnailFit": "contain",
+  "thumbnailBackground": "#ffffff",
+  "thumbnailAlt": "Architecture diagrams of INTELLECT-3 and INTELLECT-4. INTELLECT-3 has 46 layers, one residual stream, grouped-query attention and 8 of 128 experts. INTELLECT-4 has 43 layers, four mixed residual streams, sparse attention and 6 of 256 experts.",
+  "thumbnailWidth": 4000,
+  "thumbnailHeight": 2250,
+  "published": true
+}

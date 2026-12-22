@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "BlogPosting",
+  "title": "INTELLECT-3 vs INTELLECT-4",
+  "authors": [
+    "Najmul Hasan"
+  ],
+  "authorProfileUrl": "https://najmulhasan-code.github.io/discovery/profile.json",
+  "canonicalUrl": "https://najmulhasan-code.github.io/blog/intellect-3-vs-4",
+  "datePublished": "2026-12-22",
+  "description": "INTELLECT-3 and INTELLECT-4 have the same basic block: attention, then MoE. The main differences are the residual path and attention.",
+  "category": "LLM Architecture",
+  "keywords": [
+    "LLM Architecture",
+    "INTELLECT-3",
+    "INTELLECT-4",
+    "Sparse Attention",
+    "Hyper-Connections",
+    "Mixture of Experts"
+  ],
+  "links": [],
+  "content": {
+    "scope": "Full blog article.",
+    "mediaType": "text/html",
+    "baseUrl": "https://najmulhasan-code.github.io/blog/intellect-3-vs-4/",
+    "html": "<p><a href=\"https://huggingface.co/PrimeIntellect/INTELLECT-3\">INTELLECT-3</a> uses the <a href=\"https://huggingface.co/zai-org/GLM-4.5-Air-Base\">GLM-4.5-Air-Base</a> architecture and <a href=\"https://huggingface.co/PrimeIntellect/INTELLECT-4\">INTELLECT-4</a> uses <a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base\">DeepSeek-V4-Flash-Base</a>. The basic block is the same in both: attention, then MoE, w/ RMSNorm before each. The main differences are the residual path and attention.</p>\n\n<p>In the <mark class=\"residual\">residual path</mark>, INTELLECT-3 has one stream and INTELLECT-4 has 4. Attention and the MoE only take one input, so the 4 streams are <a href=\"https://arxiv.org/abs/2512.24880\">mixed</a> into one before each of them, and the output goes back to all 4 after.</p>\n\n<p>For <mark class=\"attention\">attention</mark>, INTELLECT-3 uses <a href=\"https://arxiv.org/abs/2305.13245\">GQA</a>. In INTELLECT-4, every layer reads the last 128 tokens, and most layers also read a compressed version of the text (<a href=\"https://arxiv.org/abs/2606.19348\">CSA or HCA</a>). So it needs extra parts to compress the text and to pick what to read.</p>\n\n<p>The <mark class=\"experts\">MoE</mark> has the same parts in both. INTELLECT-4 has 2x the experts, but each token uses 6 of them, and in INTELLECT-3 it uses 8.</p>\n"
+  }
+}
