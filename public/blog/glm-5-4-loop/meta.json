@@ -11,6 +11,13 @@
     "Sparse Attention",
     "Mixture of Experts"
   ],
+  "resources": [
+    {
+      "label": "Read on Twitter",
+      "url": "https://x.com/_najmulhasan/status/2135792380318036273",
+      "icon": "/logos/x.svg"
+    }
+  ],
   "thumbnailFit": "contain",
   "thumbnailBackground": "#ffffff",
   "thumbnailAlt": "Architecture diagram of GLM-5.4. 26 layers run once, then 28 layers run twice with a gated update after each pass, then 24 layers run once. The loop gate and the sparse attention of both passes are opened on the right.",
