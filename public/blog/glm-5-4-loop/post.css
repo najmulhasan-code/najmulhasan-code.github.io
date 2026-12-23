@@ -1,0 +1,97 @@
+/* Styles for the glm-5-4-loop post only: a larger opening line, then the main diagram, then the text. */
+
+[data-post="glm-5-4-loop"].watercolor-article {
+  background: #ffffff;
+}
+
+[data-post="glm-5-4-loop"] .post-hero {
+  padding-top: 3.5rem;
+  padding-bottom: 2.25rem;
+}
+
+[data-post="glm-5-4-loop"] .post-hero-inner {
+  max-width: 45rem;
+}
+
+[data-post="glm-5-4-loop"] .post-hero h1 {
+  max-width: 36rem;
+  color: #03102b;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+/* The template puts the main diagram above the text. Laying everything out in one column
+   lets the first paragraph come before it. */
+[data-post="glm-5-4-loop"] .post-hero + div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+[data-post="glm-5-4-loop"] .post-body,
+[data-post="glm-5-4-loop"] .post-prose {
+  display: contents;
+}
+
+[data-post="glm-5-4-loop"] .post-prose > * {
+  width: 100%;
+  max-width: 42rem;
+}
+
+[data-post="glm-5-4-loop"] .post-prose > p {
+  margin: 0 0 1.4rem;
+  color: #03102b;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+[data-post="glm-5-4-loop"] .post-prose > p:first-child {
+  order: -1;
+  margin-bottom: 0;
+  font-size: 1.3125rem;
+  line-height: 1.6;
+}
+
+/* The main diagram runs wider than the text so its small labels stay readable. */
+[data-post="glm-5-4-loop"] .post-teaser {
+  width: min(100%, 60rem) !important;
+  margin: 2.5rem 0;
+}
+
+[data-post="glm-5-4-loop"] .post-teaser > div {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+[data-post="glm-5-4-loop"] .post-prose > figure {
+  margin: 1.5rem 0 2.5rem;
+}
+
+[data-post="glm-5-4-loop"] .post-prose > figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Phones: the figures keep a readable size and scroll sideways. */
+@media (max-width: 767px) {
+  [data-post="glm-5-4-loop"] .post-prose > p:first-child {
+    font-size: 1.1875rem;
+  }
+
+  [data-post="glm-5-4-loop"] .post-teaser > div,
+  [data-post="glm-5-4-loop"] .post-prose > figure {
+    overflow-x: auto;
+  }
+
+  [data-post="glm-5-4-loop"] .post-teaser img,
+  [data-post="glm-5-4-loop"] .post-prose > figure img {
+    width: 44rem;
+    max-width: none;
+  }
+}

@@ -347,6 +347,29 @@
     },
     {
       "@type": "BlogPosting",
+      "@id": "https://najmulhasan-code.github.io/blog/glm-5-4-loop#article",
+      "url": "https://najmulhasan-code.github.io/blog/glm-5-4-loop",
+      "headline": "GLM-5.4 architecture: how the loop works",
+      "description": "GLM-5.4 has a loop now. The 28 layers in the middle run twice w/ the same weights.",
+      "author": {
+        "@id": "https://najmulhasan-code.github.io/#person"
+      },
+      "datePublished": "2026-12-23",
+      "inLanguage": "en",
+      "keywords": [
+        "LLM Architecture",
+        "GLM-5.4",
+        "Looped Transformer",
+        "Sparse Attention",
+        "Mixture of Experts"
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://najmulhasan-code.github.io/blog/glm-5-4-loop"
+      }
+    },
+    {
+      "@type": "BlogPosting",
       "@id": "https://najmulhasan-code.github.io/blog/intellect-3-vs-4#article",
       "url": "https://najmulhasan-code.github.io/blog/intellect-3-vs-4",
       "headline": "INTELLECT-3 vs INTELLECT-4",

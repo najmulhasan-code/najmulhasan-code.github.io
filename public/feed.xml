@@ -4,7 +4,16 @@
   <title>Najmul Hasan: Research and Writing</title>
   <link href="https://najmulhasan-code.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://najmulhasan-code.github.io/"/>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <entry>
+    <id>https://najmulhasan-code.github.io/blog/glm-5-4-loop</id>
+    <title>GLM-5.4 architecture: how the loop works</title>
+    <link href="https://najmulhasan-code.github.io/blog/glm-5-4-loop"/>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author><name>Najmul Hasan</name></author>
+    <summary type="text">GLM-5.4 has a loop now. The 28 layers in the middle run twice w/ the same weights.</summary>
+  </entry>
   <entry>
     <id>https://najmulhasan-code.github.io/blog/intellect-3-vs-4</id>
     <title>INTELLECT-3 vs INTELLECT-4</title>

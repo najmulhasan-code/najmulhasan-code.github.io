@@ -307,6 +307,24 @@
   ],
   "posts": [
     {
+      "slug": "glm-5-4-loop",
+      "title": "GLM-5.4 architecture: how the loop works",
+      "author": "Najmul Hasan",
+      "date": "2026-12-23",
+      "description": "GLM-5.4 has a loop now. The 28 layers in the middle run twice w/ the same weights.",
+      "category": "LLM Architecture",
+      "tags": [
+        "LLM Architecture",
+        "GLM-5.4",
+        "Looped Transformer",
+        "Sparse Attention",
+        "Mixture of Experts"
+      ],
+      "canonicalUrl": "https://najmulhasan-code.github.io/blog/glm-5-4-loop",
+      "documentUrl": "https://najmulhasan-code.github.io/discovery/blog/glm-5-4-loop.json",
+      "links": []
+    },
+    {
       "slug": "intellect-3-vs-4",
       "title": "INTELLECT-3 vs INTELLECT-4",
       "author": "Najmul Hasan",

@@ -1,0 +1,20 @@
+{
+  "title": "GLM-5.4 architecture: how the loop works",
+  "date": "2026-12-23",
+  "description": "GLM-5.4 has a loop now. The 28 layers in the middle run twice w/ the same weights.",
+  "excerpt": "GLM-5.4 has a loop now. The 28 layers in the middle run twice w/ the same weights.",
+  "category": "LLM Architecture",
+  "tags": [
+    "LLM Architecture",
+    "GLM-5.4",
+    "Looped Transformer",
+    "Sparse Attention",
+    "Mixture of Experts"
+  ],
+  "thumbnailFit": "contain",
+  "thumbnailBackground": "#ffffff",
+  "thumbnailAlt": "Architecture diagram of GLM-5.4. 26 layers run once, then 28 layers run twice with a gated update after each pass, then 24 layers run once. The loop gate and the sparse attention of both passes are opened on the right.",
+  "thumbnailWidth": 3000,
+  "thumbnailHeight": 3394,
+  "published": true
+}

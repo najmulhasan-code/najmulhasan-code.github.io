@@ -1,0 +1,13 @@
+<p>So <a href="https://huggingface.co/zai-org/GLM-5.4">GLM-5.4</a> has a loop now. The 28 layers in the middle run twice w/ the same weights, so a token goes through them, comes back to the first one, and goes through all of them again before it moves on to the rest of the model.</p>
+
+<p>The looped layers are sparse attention and MoE. In the first pass, an indexer runs every fourth layer and picks up to 2,048 tokens to attend to, and the next three layers reuse its picks. The second pass is going to use those picks again, and also the KV that each layer made here.</p>
+
+<p>Before the second pass starts, theres a gate. At this point the token has two versions, the one that went into the first pass and the one that came out of it, and the gate mixes them. It looks at the one that went in and gives one number between 0 and 1 for each token. At 0 the token stays as it went in, and at 1 its fully what came out. The second pass starts from that mix.</p>
+
+<p>In the second pass MoE routes every token again, but the attention changes. The indexer doesnt run this time, and each layer goes back to its picks from the first pass and the KV it saved for them. That KV is all from the first pass though, so w/ only that, a token would see nothing of what the second pass did to earlier tokens. It gets that from the second pass KV of the last 128 tokens, which each layer also reads, and both go into the same softmax.</p>
+
+<figure><img src="passes.png" width="3000" height="1070" alt="What attention reads in each pass. Pass 1 reads the top 2048 tokens from the pass 1 KV. Pass 2 reads the same 2048 from the pass 1 KV and the last 128 tokens from the pass 2 KV."></figure>
+
+<p>Then theres another gate, w/ its own weights. It looks at what went into the second pass and mixes it w/ what came out. After that the token leaves the loop and goes through the remaining layers once.</p>
+
+<p>The model has 78 layers, but since 28 of them run twice, a token goes through 106. So the loop costs more compute, but the only weights it adds are the two gates, which are 12,290 params in a 744B model. It doesnt need much extra KV cache either, bc the second pass only reads the last 128 tokens of its own KV.</p>

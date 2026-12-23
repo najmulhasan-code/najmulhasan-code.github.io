@@ -85,6 +85,13 @@ This file indexes the public research and project materials on this site. Use ea
 
 ## Writing
 
+### [GLM-5.4 architecture: how the loop works](https://najmulhasan-code.github.io/blog/glm-5-4-loop)
+
+- Published: 2026-12-23
+- Summary: GLM-5.4 has a loop now. The 28 layers in the middle run twice w/ the same weights.
+- Topics: LLM Architecture, GLM-5.4, Looped Transformer, Sparse Attention, Mixture of Experts
+- Full blog article and metadata: [JSON](https://najmulhasan-code.github.io/discovery/blog/glm-5-4-loop.json)
+
 ### [INTELLECT-3 vs INTELLECT-4](https://najmulhasan-code.github.io/blog/intellect-3-vs-4)
 
 - Published: 2026-12-22
